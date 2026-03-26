@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Test"
+           tests="5"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="3.893">
+  <properties />
+  
+  
+            <testcase name="deleteStation" time="2.012" classname="tests.WeatherMapTest" />
+                <testcase name="foreCastAPIValidationTest" time="0.435" classname="tests.WeatherMapTest" />
+                <testcase name="registerWeatherStationTest" time="0.525" classname="tests.WeatherMapTest" />
+                <testcase name="getRegisterWatherStationTest" time="0.579" classname="tests.WeatherMapTest" />
+                <testcase name="registerWeatherStationTest" time="0.342" classname="tests.WeatherMapTest" />
+      
+</testsuite>
